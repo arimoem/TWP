@@ -2,9 +2,7 @@ name: Deploy TWP to GitHub Pages
 
 on:
   push:
-    branches:
-      - main
-      - arena/3eb2386d-twp
+    branches: [main]
   workflow_dispatch:
 
 permissions:
